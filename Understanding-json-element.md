@@ -63,7 +63,7 @@ __transformations__
 ]
 ```
 
-Please refer to our [wiki](/transformations) page for understanding `transformations` element in detail.
+Please refer to our [wiki](transformations) page for understanding `transformations` element in detail.
 
 __outputs__
 

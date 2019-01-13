@@ -86,7 +86,9 @@ Following json snippet with save dataframe "UDFData-Filter-newCol" at location â
 
 __Examples: complete json__
 
-The files mentioned under "location" can be downloaded from [here](https://gist.github.com/arun-y/75fc6018145e4cff00073c1fd63796ad). Download this gist as a zip you to local drive and unzip it. Update the 
+The files mentioned under `"location"` can be downloaded from [here](https://gist.github.com/arun-y/75fc6018145e4cff00073c1fd63796ad). Click at "Download ZIP" button and to save it locally. 
+Unzip the gist and update `"location"` filed in below sample accordingly. 
+
 value of "location" field accordingly.
 
 ```json

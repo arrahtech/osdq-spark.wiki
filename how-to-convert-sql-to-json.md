@@ -31,4 +31,4 @@ OR (if it is database)
 }
 ```
 
-We have several other examples of different kind or queries, please refer our [wiki](/sample-sql-to-json) page for details.
+We have several other examples of different kind or queries, please refer our [wiki](sample-sql-to-json) page for details.

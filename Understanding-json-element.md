@@ -101,7 +101,7 @@ __Examples: complete json__
   "datasources": [
     {
       "name": "mat",
-      "location":"/path/to/material.csv",
+      "location":"/path/to/[material.csv](https://gist.githubusercontent.com/arun-y/75fc6018145e4cff00073c1fd63796ad/raw/be8d48e773a4f0a758dff4bedac68ca94fd8303f/Material.txt)",
       "locationType": "static",
       "format": "|",
       "selectedColumns": [],

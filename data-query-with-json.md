@@ -28,8 +28,8 @@ Once you understood the json elements, you can refer to [How to convert SQL to J
 
 ## Architecture
 
-![jsonFrameworkArch2](/uploads/06ecbaa44cd2a5828758ff72f53a975f/jsonFrameworkArch2.png)
+![jsonFrameworkArch2](https://github.com/arrahtech/osdq-spark/blob/master/jsonFrameworkArch2.png)
 
 
-![jsonFrameworkArch3](/uploads/e484466cd2977c63b350e313305a58db/jsonFrameworkArch3.png)
+![jsonFrameworkArch3](https://github.com/arrahtech/osdq-spark/blob/master/jsonFrameworkArch3.png)
 
